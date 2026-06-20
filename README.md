@@ -1,14 +1,14 @@
-#ChatApp
+# ChatApp
 
 Client-server chat application built with Qt/C++.
 
-##Technologies:
+## Technologies:
 - Qt 6, C++
 - QTcpSocket, QThread
 - JSON protocol
 - SQLite (server)
 
-##Features:
+## Features:
 - Registration and authorization
 - Public chat
 - Private messages (/pm)
@@ -16,7 +16,7 @@ Client-server chat application built with Qt/C++.
 - Chat search
 - Export history to .txt
 
-  ##How to run:
+  ## How to run:
   1. Launch ChatServer.exe
   2. Launch ChatClient.exe
   3. Enter nickname and password
